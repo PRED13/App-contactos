@@ -56,62 +56,67 @@ function Register() {
 
     return (
 
-        <div className="min-h-screen flex items-center justify-center bg-gray-100">
-
-            <form
-                onSubmit={handleSubmit}
-                className="bg-white p-8 rounded-xl shadow-md w-96"
-            >
-
-                <h1 className="text-3xl font-bold mb-6 text-center">
-                    Registro
-                </h1>
-
-                <input
-                    type="text"
-                    name="nombre"
-                    placeholder="Nombre"
-                    className="w-full border p-3 mb-4 rounded"
-                    onChange={handleChange}
-                />
-
-                <input
-                    type="email"
-                    name="email"
-                    placeholder="Email"
-                    className="w-full border p-3 mb-4 rounded"
-                    onChange={handleChange}
-                />
-
-                <input
-                    type="password"
-                    name="password"
-                    placeholder="Password"
-                    className="w-full border p-3 mb-4 rounded"
-                    onChange={handleChange}
-                />
-
-                <button
-                    className="w-full bg-blue-600 text-white p-3 rounded"
+        <div className="min-h-screen flex items-center justify-center bg-[#11111b] font-mono p-4 selection:bg-[#585b70]">
+            
+            {/* Contenedor del borde con gradiente estilo ventana activa de Hyprland */}
+            <div className="bg-gradient-to-r from-[#cba6f7] via-[#89b4fa] to-[#94e2d5] p-[1px] w-full max-w-sm shadow-[0_0_20px_rgba(137,180,250,0.15)]">
+                
+                {/* Cuerpo interno del formulario */}
+                <form
+                    onSubmit={handleSubmit}
+                    className="bg-[#1e1e2e] p-8 text-[#cdd6f4]"
                 >
-                    Registrarse
-                </button>
+                    {/* Cabecera simulando una barra de título superior */}
+                    <div className="flex justify-between items-center border-b border-[#313244] pb-2 mb-6 text-xs text-[#a6adc8]">
+                        <span className="font-bold text-[#94e2d5]">~ / registro.sh</span>
+                    </div>
 
-                <p className="mt-4 text-center">
+                    <h1 className="text-2xl font-black mb-6 text-center uppercase tracking-wider text-[#f5e0dc]">
+                        Registro
+                    </h1>
 
-                    ¿Ya tienes cuenta?
+                    <input
+                        type="text"
+                        name="nombre"
+                        placeholder="Nombre"
+                        className="w-full bg-[#11111b] border border-[#45475a] text-[#cdd6f4] placeholder-[#6c7086] p-3 mb-4 text-sm outline-none focus:border-[#fab387] transition-colors"
+                        onChange={handleChange}
+                    />
 
-                    <Link
-                        to="/"
-                        className="text-blue-600 ml-2"
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        className="w-full bg-[#11111b] border border-[#45475a] text-[#cdd6f4] placeholder-[#6c7086] p-3 mb-4 text-sm outline-none focus:border-[#89b4fa] transition-colors"
+                        onChange={handleChange}
+                    />
+
+                    <input
+                        type="password"
+                        name="password"
+                        placeholder="Password"
+                        className="w-full bg-[#11111b] border border-[#45475a] text-[#cdd6f4] placeholder-[#6c7086] p-3 mb-6 text-sm outline-none focus:border-[#cba6f7] transition-colors"
+                        onChange={handleChange}
+                    />
+
+                    <button
+                        className="w-full bg-[#94e2d5] hover:bg-[#a6e3a1] text-[#11111b] p-3 text-xs font-bold uppercase tracking-widest transition-all shadow-[0_0_10px_rgba(150,226,213,0.2)]"
                     >
-                        Login
-                    </Link>
+                        Registrarse
+                    </button>
 
-                </p>
+                    <p className="mt-6 text-center text-xs text-[#a6adc8] tracking-wide">
+                        ¿Ya tienes cuenta?
+                        <Link
+                            to="/"
+                            className="text-[#89b4fa] hover:text-[#74c7ec] ml-2 underline decoration-[#313244] hover:decoration-[#89b4fa] transition-colors"
+                        >
+                            INICIAR SESIÓN
+                        </Link>
+                    </p>
 
-            </form>
-
+                </form>
+            </div>
         </div>
     );
 }

@@ -8,6 +8,8 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import Home from './pages/Home';
 
+import ProtectedRoute from './routes/ProtectedRoute';
+
 function App() {
 
     return (
@@ -28,7 +30,11 @@ function App() {
 
                 <Route
                     path="/home"
-                    element={<Home />}
+                    element={
+                        <ProtectedRoute>
+                            <Home />
+                        </ProtectedRoute>
+                    }
                 />
 
             </Routes>
